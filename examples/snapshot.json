@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-12-01T17:00:00Z",
+  "active_loans": [
+    {"loan_id":"L101","copy_id":"C100","checked_out_at":"2026-11-25T13:40:00Z"},
+    {"loan_id":"L105","copy_id":"C110","checked_out_at":"2026-11-29T15:30:00Z"},
+    {"loan_id":"L106","copy_id":"C109","checked_out_at":"2026-12-01T16:10:00Z"}
+  ]
+}

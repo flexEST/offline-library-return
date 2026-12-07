@@ -1,0 +1,7 @@
+[
+  {"branch":"Central","scanner":"desk-01","event_id":"00072","copy_id":"C100","scanned_at":"2026-12-01T14:00:00Z"},
+  {"branch":"Central","scanner":"desk-01","event_id":"00072","copy_id":"C100","scanned_at":"2026-12-01T14:00:00Z"},
+  {"branch":"Central","scanner":"desk-01","event_id":"00073","copy_id":"C110","scanned_at":"2026-12-01T14:02:00Z"},
+  {"branch":"North","scanner":"dropbox","event_id":"00073","copy_id":"C110","scanned_at":"2026-12-01T16:03:00Z"},
+  {"branch":"North","scanner":"dropbox","event_id":"00074","copy_id":"C109","scanned_at":"2026-12-01T15:55:00Z"}
+]
